@@ -20,5 +20,7 @@ object C64Media {
             "cmdhd" to UiText.res(FrontendR.string.kairo_hard_disk), "ide64" to UiText.res(FrontendR.string.kairo_hard_disk)),
         maxBytes = mapOf("disk" to 2L * 1024 * 1024, "tape" to 64L * 1024 * 1024, "prg" to 64L * 1024,
             "cart" to 16L * 1024 * 1024, "cmdhd" to 4L * 1024 * 1024 * 1024, "ide64" to 4L * 1024 * 1024 * 1024),
-        guestName = "C64")
+        guestName = "C64",
+        // Cartridges are read-only; disks, tapes, programs and hard disks are the player's to change.
+        readOnly = setOf("cart"))
 }
